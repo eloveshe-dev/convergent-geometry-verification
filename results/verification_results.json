@@ -1,0 +1,230 @@
+{
+  "all_passed": true,
+  "checks": {
+    "V1": {
+      "passed": true,
+      "statement": "u_dot=-u; D(t)=D(0)e^{-2t}"
+    },
+    "V2": {
+      "passed": true,
+      "statement": "D'(lambda) factorization"
+    },
+    "V3": {
+      "passed": true,
+      "statement": "projected lambda ODE"
+    },
+    "V4": {
+      "passed": true,
+      "cases": [
+        {
+          "c": 0.3,
+          "lambda0": 0.05,
+          "lambda_final": 0.547722557153385,
+          "target": 0.5477225575051661,
+          "abs_error": 3.517810487352335e-10,
+          "passed": true
+        },
+        {
+          "c": 0.3,
+          "lambda0": 0.3,
+          "lambda_final": 0.5477225573186546,
+          "target": 0.5477225575051661,
+          "abs_error": 1.8651147293269332e-10,
+          "passed": true
+        },
+        {
+          "c": 0.3,
+          "lambda0": 0.27386127875258304,
+          "lambda_final": 0.5477225573043084,
+          "target": 0.5477225575051661,
+          "abs_error": 2.0085766383459713e-10,
+          "passed": true
+        },
+        {
+          "c": 0.3,
+          "lambda0": 0.8215838362577491,
+          "lambda_final": 0.5477225576519865,
+          "target": 0.5477225575051661,
+          "abs_error": 1.4682044469083166e-10,
+          "passed": true
+        },
+        {
+          "c": 0.3,
+          "lambda0": 5.0,
+          "lambda_final": 0.5477225578435574,
+          "target": 0.5477225575051661,
+          "abs_error": 3.383913149690443e-10,
+          "passed": true
+        },
+        {
+          "c": 0.5,
+          "lambda0": 0.05,
+          "lambda_final": 0.7071067811865474,
+          "target": 0.7071067811865476,
+          "abs_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "c": 0.5,
+          "lambda0": 0.3,
+          "lambda_final": 0.7071067811865474,
+          "target": 0.7071067811865476,
+          "abs_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "c": 0.5,
+          "lambda0": 0.3535533905932738,
+          "lambda_final": 0.7071067811865474,
+          "target": 0.7071067811865476,
+          "abs_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "c": 0.5,
+          "lambda0": 1.0606601717798214,
+          "lambda_final": 0.7071067811865478,
+          "target": 0.7071067811865476,
+          "abs_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "c": 0.5,
+          "lambda0": 5.0,
+          "lambda_final": 0.7071067811865478,
+          "target": 0.7071067811865476,
+          "abs_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "c": 1.0,
+          "lambda0": 0.05,
+          "lambda_final": 0.9999999999999999,
+          "target": 1.0,
+          "abs_error": 1.1102230246251565e-16,
+          "passed": true
+        },
+        {
+          "c": 1.0,
+          "lambda0": 0.3,
+          "lambda_final": 0.9999999999999999,
+          "target": 1.0,
+          "abs_error": 1.1102230246251565e-16,
+          "passed": true
+        },
+        {
+          "c": 1.0,
+          "lambda0": 0.5,
+          "lambda_final": 0.9999999999999999,
+          "target": 1.0,
+          "abs_error": 1.1102230246251565e-16,
+          "passed": true
+        },
+        {
+          "c": 1.0,
+          "lambda0": 1.5,
+          "lambda_final": 1.0000000000000002,
+          "target": 1.0,
+          "abs_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "c": 1.0,
+          "lambda0": 5.0,
+          "lambda_final": 1.0000000000000002,
+          "target": 1.0,
+          "abs_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "c": 2.0,
+          "lambda0": 0.05,
+          "lambda_final": 1.414213562373095,
+          "target": 1.4142135623730951,
+          "abs_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "c": 2.0,
+          "lambda0": 0.3,
+          "lambda_final": 1.414213562373095,
+          "target": 1.4142135623730951,
+          "abs_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "c": 2.0,
+          "lambda0": 0.7071067811865476,
+          "lambda_final": 1.414213562373095,
+          "target": 1.4142135623730951,
+          "abs_error": 2.220446049250313e-16,
+          "passed": true
+        },
+        {
+          "c": 2.0,
+          "lambda0": 2.121320343559643,
+          "lambda_final": 1.4142135623730951,
+          "target": 1.4142135623730951,
+          "abs_error": 0.0,
+          "passed": true
+        },
+        {
+          "c": 2.0,
+          "lambda0": 5.0,
+          "lambda_final": 1.4142135623730951,
+          "target": 1.4142135623730951,
+          "abs_error": 0.0,
+          "passed": true
+        }
+      ]
+    },
+    "V5": {
+      "passed": true,
+      "statement": "zero-dissipation factorization"
+    },
+    "V6": {
+      "passed": true,
+      "statement": "M[DD]=0; V=Omega z; W=0"
+    },
+    "V7": {
+      "passed": true,
+      "cases": [
+        {
+          "s": 3,
+          "k": 0,
+          "max_jet_amplitude": 0.1,
+          "Hs_growth_ratio": 4096.0,
+          "expected_ratio": 4096.0,
+          "passed": true
+        },
+        {
+          "s": 4,
+          "k": 1,
+          "max_jet_amplitude": 0.1,
+          "Hs_growth_ratio": 4096.0,
+          "expected_ratio": 4096.0,
+          "passed": true
+        },
+        {
+          "s": 5,
+          "k": 2,
+          "max_jet_amplitude": 0.1,
+          "Hs_growth_ratio": 4096.0,
+          "expected_ratio": 4096.0,
+          "passed": true
+        }
+      ]
+    },
+    "V8": {
+      "passed": true,
+      "statement": "J is skew; z_dot=s Omega z; s_dot=0; W=0"
+    }
+  },
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.35-x86_64-with-glibc2.41",
+    "sympy": "1.14.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}
