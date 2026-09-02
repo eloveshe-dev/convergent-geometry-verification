@@ -1,0 +1,46 @@
+Z-DIAGNOSTIC TRACE-SECTOR REPRODUCTION
+====================================================
+mpmath dps = 50
+grid points/axis = 2001
+
+[C_chi]
+real roots of 12u^5 - 16u^4 - 5u + 4 = 0:
+  -0.746052657215918850352463
+  0.587154665461851420141442
+  1.39852472591949279071604
+u_chi = 0.587154665461851420141442
+X_chi = 2 u_chi^2 = 0.689501202347237313918303
+C_chi^mom = 0.540981132231274649416158
+1/C_chi^mom = 1.84849330303906118373002
+
+[u0 branch switch]
+real roots of 24u^5 - 28u^4 - 6u + 5 = 0:
+  -0.672629086803096193524235
+  0.57484173951699462696586
+  1.21057951214407943335191
+u0 = 0.57484173951699462696586
+
+[C_D]
+real roots of 36u^5 - 56u^4 - 15u + 10 = 0:
+  -0.709315620943105354406924
+  0.503918109388915416317599
+  1.61374386282695779666812
+u_D = 0.503918109388915416317599
+t_D = 4 u_D^4 = 0.257928810401011013165344
+H(u_D,t_D) = -0.280125772203454546778866
+C_D^mom = 0.280125772203454546778866
+1/C_D^mom = 3.56982505441770941901627
+H(u0,t0) = -0.235740112391801611673176
+
+[Independent grid scans]
+chi grid max = 0.540980936393727 at u=0.587000000, X=0.689138000
+D grid min   = -0.280125716917857 at u=0.504000000, t=0.258096513
+
+[Final paper constants]
+C_chi^mom = 0.540981132231274649
+C_D^mom   = 0.280125772203454547
+alpha_cl sufficient interval: -1 < alpha_cl < 1.84849330303906118
+
+NOTE: These constants establish only the stated Z-diagnostic
+trace-sector sufficient nondegeneracy bound. They do not prove
+full ghost/gradient stability or strong hyperbolicity.
